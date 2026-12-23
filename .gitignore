@@ -1,0 +1,16 @@
+# Local configuration
+.env
+.env.*
+.DS_Store
+
+# Keep licensed GRID feeds, indexes, extracts and databases out of git.
+stl-hackathon-2026-grid-starter/
+data/
+meta/
+series.csv
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+*.duckdb.wal
